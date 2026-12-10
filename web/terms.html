@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aflaosi Partner | Terms of Service</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0F0F12;
+            --card-bg: #1A1A22;
+            --primary-purple: #673AB7;
+            --primary-purple-dark: #311B92;
+            --accent-green: #00E676;
+            --text-light: #FFFFFF;
+            --text-muted: #A0A0B0;
+            --border-color: rgba(103, 58, 183, 0.3);
+            --highlight-bg: rgba(103, 58, 183, 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+        }
+
+        /* Header Gradient */
+        .header {
+            background: linear-gradient(135deg, var(--primary-purple-dark) 0%, var(--primary-purple) 100%);
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .header p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .meta-info {
+            display: inline-block;
+            margin-top: 15px;
+            background: rgba(0, 0, 0, 0.25);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            color: var(--accent-green);
+            font-weight: 600;
+        }
+
+        /* Content Area */
+        .content {
+            padding: 50px;
+        }
+
+        .intro {
+            font-size: 17px;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding-bottom: 25px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: var(--text-light);
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 20px;
+            background-color: var(--primary-purple);
+            border-radius: 2px;
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 20px;
+            padding-left: 5px;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 12px;
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--accent-green);
+            font-weight: bold;
+            font-size: 18px;
+            position: absolute;
+            left: 5px;
+            top: -2px;
+        }
+
+        /* Highlight Cards */
+        .highlight-card {
+            background-color: var(--highlight-bg);
+            border-left: 4px solid var(--accent-green);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 20px 0;
+            border-top: 1px solid var(--border-color);
+            border-right: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .highlight-card h3 {
+            color: var(--accent-green);
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .highlight-card p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+        a {
+            color: var(--accent-green);
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+
+        a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: rgba(0, 0, 0, 0.3);
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 768px) {
+            body {
+                padding: 0;
+            }
+            .container {
+                border-radius: 0;
+                border: none;
+            }
+            .header {
+                padding: 40px 20px;
+            }
+            .content {
+                padding: 25px 20px;
+            }
+            .header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>AFLAOSI PARTNER</h1>
+        <p>Field Agent & Partner Terms of Service</p>
+        <div class="meta-info">Effective Date: February 2026</div>
+    </div>
+
+    <div class="content">
+        <p class="intro">
+            Welcome to the <strong>Aflaosi Partner Program</strong>. These Terms of Service ("Terms") govern your relationship with Aflaosi as an independent field agent, affiliate, or partner ("Partner", "Agent", or "You"). By registering as a Partner, accepting referral codes, or conducting field inspections, you agree to these Terms.
+        </p>
+
+        <!-- 1. Partner Role & Registration -->
+        <section>
+            <h2>1. Partner Eligibility & Agent Identification</h2>
+            <ul>
+                <li><strong>Partner Code Assignment:</strong> Upon approval, partners receive a unique <strong>Partner Agent Code</strong> used to track merchant onboarding, buyer referrals, and field inspections.</li>
+                <li><strong>Independent Status:</strong> Partners act as independent contractors and not as employees or legal agents of Aflaosi. You are responsible for all personal taxes and local business requirements.</li>
+                <li><strong>Account Integrity:</strong> You must maintain accurate identity details and report any unauthorized use of your Partner Code immediately.</li>
+            </ul>
+        </section>
+
+        <!-- 2. Commissions & Partner Rewards -->
+        <section>
+            <h2>2. Commission Structure & Rewards</h2>
+            <p>Partners earn commissions based on verified ecosystem activities:</p>
+
+            <div class="highlight-card">
+                <h3>💰 Partner Earnings & Commission Policy</h3>
+                <p>Partners are entitled to earn rewards across three main channels: <strong>(a) Merchant Registrations</strong> linked to your Partner Code, <strong>(b) Referral Sales</strong> generated by referred buyers or sellers, and <strong>(c) Inspection Facilitation Fees</strong> for completed field assignments.</p>
+            </div>
+
+            <ul>
+                <li><strong>Calculation & Lifetime Tracking:</strong> Commissions are calculated automatically based on platform fees generated by your referred network.</li>
+                <li><strong>Payout Requirements:</strong> Earnings become withdrawable once referred transactions clear platform security checks and buyer confirmation periods.</li>
+                <li><strong>Zero-Tolerance for Manipulation:</strong> Any fraudulent self-referrals, fake merchant onboarding, or system gaming results in immediate account termination, forfeiture of earnings, and ban from the network.</li>
+            </ul>
+        </section>
+
+        <!-- 3. Field Inspections & Location Tracking -->
+        <section>
+            <h2>3. Field Inspections & Data Responsibilities</h2>
+            <p>When acting as a field agent for high-value items (e.g., land, vehicles, heavy machinery):</p>
+
+            <div class="highlight-card" style="border-left-color: var(--primary-purple);">
+                <h3 style="color: #FFF;">📍 Precise Location & Media Collection</h3>
+                <p>To verify inspection authenticity, the Aflaosi Partner platform collects <strong>precise GPS location data</strong> and requires high-resolution photos/videos during physical inspections. Partners must enable location permissions while performing active inspections.</p>
+            </div>
+
+            <ul>
+                <li><strong>Inspection Accuracy:</strong> Agents must provide honest, objective assessment reports. Falsifying vehicle condition scores, property boundary markers, or listing details is strictly prohibited.</li>
+                <li><strong>Liability Limitations:</strong> Field reports represent point-in-time observations. Aflaosi and Field Agents are not liable for latent defects or legal ownership disputes discovered after transactions conclude.</li>
+            </ul>
+        </section>
+
+        <!-- 4. Conduct & Platform Integrity -->
+        <section>
+            <h2>4. Code of Conduct</h2>
+            <ul>
+                <li><strong>Professional Representation:</strong> Partners must interact professionally with merchants, buyers, and landowners during field visits.</li>
+                <li><strong>Confidentiality:</strong> Confidential merchant data or buyer verification details obtained during inspections must not be disclosed to third parties.</li>
+            </ul>
+        </section>
+
+        <!-- 5. Account & Data Deletion -->
+        <section>
+            <h2>5. Privacy & Data Rights</h2>
+            <p>
+                Partner data is managed in compliance with platform standards and Google Play policies. You maintain full control over your account status.
+            </p>
+            <div class="highlight-card">
+                <h3>🗑️ Partner Account Deletion</h3>
+                <p>Partners may request account and data deletion at any time in the App Settings or via the <a href="https://aflaosi.com/delete-account">Aflaosi Deletion Portal</a>. Outstanding payout balances will be settled prior to account closure provided there are no active fraud holds.</p>
+            </div>
+        </section>
+
+        <!-- 6. Contact -->
+        <section>
+            <h2>6. Contact & Partner Support</h2>
+            <p>For commission inquiries, inspection support, or legal concerns:</p>
+            <ul>
+                <li><strong>Partner Desk:</strong> <a href="https://partners.aflaosi.com">aflaosi.com</a></li>
+                <li><strong>Account Deletion Portal:</strong> <a href="https://partners.aflaosi.com/deleteAccount">partners.aflaosi.com/deleteAccount</a></li>
+            </ul>
+        </section>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Aflaosi Partner Network. All rights reserved.
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aflaosi | Legal Center</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #673AB7; /* Deep Purple */
+            --primary-light: #f4f0fa;
+            --text-dark: #1a1a1a;
+            --text-muted: #666;
+            --glass: rgba(255, 255, 255, 0.8);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: var(--text-dark);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            display: flex;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        /* Navigation Sidebar */
+        .sidebar {
+            width: 30%;
+            background: var(--primary);
+            padding: 40px;
+            color: white;
+        }
+
+        .sidebar h1 { font-size: 28px; margin-bottom: 30px; letter-spacing: 2px; }
+
+        .nav-link {
+            display: block;
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            margin-bottom: 20px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover, .nav-link.active { color: white; transform: translateX(5px); }
+
+        /* Content Area */
+        .content {
+            width: 70%;
+            padding: 60px;
+            height: 80vh;
+            overflow-y: auto;
+            background: white;
+        }
+
+        h2 { color: var(--primary); font-size: 24px; margin-top: 40px; }
+        p { margin-bottom: 20px; font-size: 16px; color: var(--text-muted); }
+
+        .highlight-box {
+            background: var(--primary-light);
+            border-left: 5px solid var(--primary);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 768px) {
+            .container { flex-direction: column; margin: 0; border-radius: 0; }
+            .sidebar, .content { width: 100%; box-sizing: border-box; }
+            .sidebar { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="sidebar">
+        <h1>AFLAOSI</h1>
+        <p>Legal & Compliance Hub</p>
+        <hr style="opacity: 0.2; margin: 30px 0;">
+        <a href="#privacy" class="nav-link active">Privacy Policy</a>
+        <a href="#terms" class="nav-link">Terms of Service</a>
+        <a href="#cookies" class="nav-link">Cookie Policy</a>
+    </div>
+
+    <div class="content">
+        <section id="privacy">
+            <span style="text-transform: uppercase; color: var(--primary); font-weight: bold;">Privacy Policy</span>
+            <h2>How We Handle Your Data</h2>
+            <p>At Aflaosi, we prioritize the trust of our buyers, merchants, and field agents. This policy explains our data practices as of February 2026.</p>
+            
+            <div class="highlight-box">
+                <strong>Crucial Disclosure:</strong> We collect high-resolution images via the "Snap & Bid" feature to facilitate merchant bidding. We also track precise location data for field inspections of cars and land.
+            </div>
+
+            <h3>1. Data Collection</h3>
+            <p>We collect your registration details, transaction history, and unique <b>Partner Agent Codes</b> to ensure lifetime commissions are calculated accurately.</p>
+        </section>
+
+        <hr style="margin: 60px 0; opacity: 0.1;">
+
+        <section id="terms">
+            <span style="text-transform: uppercase; color: var(--primary); font-weight: bold;">Terms of Service</span>
+            <h2>Platform Agreements</h2>
+            <p>By using the Aflaosi, you agree to the following operational standards.</p>
+
+            <h3>2. Inspection Liability</h3>
+            <p>Aflaosi facilitates physical inspections through field agents. While we strive for accuracy, the final purchase decision rests with the buyer. Aflaosi is not liable for latent defects in vehicles or land title disputes arising after the transaction.</p>
+
+            <div class="highlight-box">
+                <strong>Partner Rewards:</strong> Partners are entitled to commissions on (a) merchant registrations, (b) referral sales, and (c) inspection facilitation. Manipulation of these systems results in immediate termination.
+            </div>
+        </section>
+		
+		<section id="deletion">
+    <h2>3. Right to Deletion</h2>
+    <p>In compliance with Google Play's 2026 standards, Aflaosi provides a straightforward way to delete your account and all associated data.</p>
+    <div class="highlight-box">
+        <strong>Request Deletion:</strong> You can delete your account directly in the App Settings or by visiting 
+        <a href="https://aflaosi.com/delete-account" style="color: var(--primary);">our Deletion Portal</a>.
+    </div>
+</section>
+    </div>
+</div>
+
+</body>
+</html>

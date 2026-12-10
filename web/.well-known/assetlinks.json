@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aflaosi.partners",
+      "sha256_cert_fingerprints": [
+        "YOUR_SHA256_FINGERPRINT",
+        "A2:9C:CF:EE:DE:2E:11:37:F7:6A:91:07:D7:93:69:C7:7B:36:E6:9A:72:65:6B:A3:D2:B4:C4:1B:0E:0E:FC:C1"
+      ]
+    }
+  }
+]
