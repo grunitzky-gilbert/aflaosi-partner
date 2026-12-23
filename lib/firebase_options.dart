@@ -31,34 +31,36 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: "AIzaSyA2TwbXwKTvAX95_argKWCMxu-jGdj3NZ0",
-    authDomain: "aflaosi.firebaseapp.com",
-    projectId: "aflaosi",
-    storageBucket: "aflaosi.firebasestorage.app",
-    messagingSenderId: "455809497036",
-    appId: "1:455809497036:web:0207d7dcf16d35fd678f69",
-    measurementId: "G-CPR0VCL9JY",
-  );
+      apiKey: "",
+      authDomain: "",
+      projectId: "",
+      storageBucket: "",
+      messagingSenderId: "",
+      appId: "",
+      measurementId: "");
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: "AIzaSyCfL47BN9OBsvVv799Vkzwc7FOCBluJrOQ",
-    appId: "1:455809497036:android:4f8816025fe42764678f69",
-    messagingSenderId: "152820993761",
-    projectId: "aflaosi",
-    databaseURL: "aflaosi-default-rtdb.europe-west1.firebasedatabase.app",
-    storageBucket: "aflaosi.appspot.com",
+    apiKey: "",
+    appId: "",
+    messagingSenderId: "",
+    projectId: "",
+    databaseURL:
+        "",
+    storageBucket: "",
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: "AIzaSyCfL47BN9OBsvVv799Vkzwc7FOCBluJrOQ",
-    appId: "1:455809497036:android:4f8816025fe42764678f69",
-    messagingSenderId: "152820993761",
-    projectId: "aflaosi",
-    databaseURL: "aflaosi-default-rtdb.europe-west1.firebasedatabase.app",
+    apiKey: "",
+    appId: "",
+    messagingSenderId: "",
+    projectId: "",
+    databaseURL:
+        "",
+    storageBucket: "",
     androidClientId:
-        '406099696497-17qn06u8a0dc717u8ul7s49ampk13lul.apps.googleusercontent.com',
+        '',
     iosClientId:
-        '406099696497-584r3j0bb2to4prgnjj2nfn1or1pqqbg.apps.googleusercontent.com',
-    iosBundleId: 'io.flutter.plugins.firebase.analytics.example',
+        '',
+    iosBundleId: '',
   );
 }
