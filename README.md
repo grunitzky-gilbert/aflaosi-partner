@@ -66,8 +66,8 @@ Ensure your development environment has the required tooling and project credent
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd <partner-project-directory>
+   git clone https://github.com/grunitzky-gilbert/aflaosi-partner.git
+   cd aflaosi-partner
    ```
 
 2. **Install dependencies**
